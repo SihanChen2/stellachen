@@ -398,8 +398,10 @@
   <a class="nav-logo" href="#hero">S. CHEN</a>
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
+    <li><a href="#news">News</a></li>
     <li><a href="#education">Education</a></li>
-    <li><a href="#publications">Research</a></li>
+    <li><a href="#projects">Research</a></li>
+    <li><a href="#publications">Publications</a></li>
     <li><a href="#ai-learning">AI Learning</a></li>
     <li><a href="#awards">Awards</a></li>
   </ul>
@@ -410,7 +412,7 @@
 <!-- HERO -->
 <section id="hero">
   <h1 class="hero-name">Sihan<br><em>Stella</em> Chen</h1>
-  <p class="hero-subtitle"><em>Machine learning</em> for photophysical property prediction and <em>LLM agents</em> for autonomous chemical research.</p>
+  <p class="hero-subtitle"><em>Machine learning</em> for optical and photophysical materials, <em>machine-learned potentials</em> and <em>autonomous experimentation</em>, grounded in wet-lab chemistry since 2018.</p>
   <div class="hero-links">
     <a class="btn btn-fill" href="https://scholar.google.com/citations?hl=en&user=vmRHhn4AAAAJ" target="_blank">Google Scholar</a>
     <a class="btn" href="https://www.linkedin.com/in/sihan-chen-505226335/?skipRedirect=true" target="_blank">LinkedIn</a>
@@ -428,11 +430,13 @@
 <section id="about">
   <div class="section-label">01 — About</div>
   <h2>Research Profile</h2>
-  <p>I am a 3rd year PhD student in Chemistry at <strong>Carnegie Mellon University</strong>, advised by <a href="https://olexandrisayev.com/" target="_blank">Prof. Olexandr Isayev</a>. My research now centers on two directions: machine learning for predicting the photophysical and optical properties of molecules and materials, and LLM agents for autonomous chemical research.</p>
-  <p>This builds on a background in experimental photophysics. I previously worked with <strong>Prof. Rongchao Jin</strong>, one of the pioneers of atomically precise metal nanoclusters, on gold nanoclusters and their optical behavior — including NIR-to-visible photon upconversion and shortwave infrared emission — along with triplet energy transfer and photosensitizer design.</p>
-  <p>Beyond gold nanoclusters, my research background spans a range of functional material systems — including <strong>metal-organic frameworks (MOFs)</strong>, <strong>metal-organic compounds</strong>, <strong>3D printing materials</strong>, and <strong>organic photosensitizers</strong> — with hands-on project experience in each area. I have published in <strong>JACS, Angew. Chem. Int. Ed., Acc. Chem. Res., J. Phys. Chem. Lett.</strong>, and <strong>Chem. Commun.</strong></p>
+  <p>I am a PhD candidate in Chemistry at <strong>Carnegie Mellon University</strong>, advised by <a href="https://olexandrisayev.com/" target="_blank">Prof. Olexandr Isayev</a>. I passed my thesis proposal in November 2026. My thesis asks whether a machine-learning model can learn how its environment changes a molecule, using the solvent-dependent absorption and emission of organic dyes as a first test. I combine literature-scale benchmarks, machine-learned interatomic potentials (AIMNet2), quantum chemistry and automated experiments, and I build LLM agents for chemical research.</p>
+  <p>This builds on a background in experimental photophysics. I previously worked with <strong>Prof. Rongchao Jin</strong>, one of the pioneers of atomically precise metal nanoclusters, on gold nanoclusters and their optical behavior, including NIR-to-visible photon upconversion, shortwave infrared emission, triplet energy transfer and photosensitizer design.</p>
+  <p>I have worked in research labs since early 2018, in five wet labs spanning <strong>metal-organic frameworks (MOFs)</strong>, <strong>metal-organic compounds</strong>, <strong>3D printing materials</strong> and <strong>organic photosensitizers</strong>. That domain knowledge is what I rely on to judge whether a model's output obeys physical laws. I have published in <strong>JACS, Angew. Chem. Int. Ed., Acc. Chem. Res., J. Phys. Chem. Lett., Chem. Commun.</strong> and <strong>ICLR</strong>.</p>
   <div class="interests">
     <span class="tag">ML for Materials</span>
+    <span class="tag">Optical Materials</span>
+    <span class="tag">Solvent Effects</span>
     <span class="tag">LLM Agents</span>
     <span class="tag">Autonomous Chemical Research</span>
     <span class="tag">Photophysics &amp; Excited States</span>
@@ -443,16 +447,45 @@
   </div>
 </section>
 
+
+<!-- NEWS -->
+<section id="news">
+  <div class="section-label">02 — News</div>
+  <h2>Latest</h2>
+  <div class="pub-list">
+    <div class="pub-item reveal">
+      <div class="pub-title">Attending NeurIPS 2026 in Atlanta.</div>
+      <div class="pub-venue">Dec 2026</div>
+    </div>
+    <div class="pub-item reveal">
+      <div class="pub-title">Passed my thesis proposal and became a PhD candidate.</div>
+      <div class="pub-venue">Nov 2026</div>
+    </div>
+    <div class="pub-item reveal">
+      <div class="pub-title">Started a collaboration with CMU RAILab on automated stock-solution preparation.</div>
+      <div class="pub-venue">Fall 2026</div>
+    </div>
+    <div class="pub-item reveal">
+      <div class="pub-title">Joined the ERC Synergy Grant project SUSTECH (University of Pisa, Sant'Anna School of Advanced Studies, University of Vienna, CMU).</div>
+      <div class="pub-venue">Fall 2026</div>
+    </div>
+    <div class="pub-item reveal">
+      <div class="pub-title">ExpertLongBench appeared at ICLR 2026; co-authored papers in JACS, Acc. Chem. Res., Small Structures and J. Phys. Chem. Lett.</div>
+      <div class="pub-venue">2026</div>
+    </div>
+  </div>
+</section>
+
 <!-- EDUCATION -->
 <section id="education">
-  <div class="section-label">02 — Education</div>
+  <div class="section-label">03 — Education</div>
   <h2>Academic Background</h2>
   <div class="edu-grid">
     <div class="edu-item reveal">
       <div class="edu-school">Carnegie Mellon University</div>
       <div class="edu-date">Aug 2024 – Present</div>
-      <div class="edu-degree">PhD in Chemistry</div>
-      <div class="edu-gpa">Advisor: <a href="https://olexandrisayev.com/" target="_blank" style="color:inherit">Olexandr Isayev</a> · GPA 4.0 / 4.0<br>Qualifying Exam Oral Portion Passed</div>
+      <div class="edu-degree">PhD Candidate in Chemistry</div>
+      <div class="edu-gpa">Advisor: <a href="https://olexandrisayev.com/" target="_blank" style="color:inherit">Olexandr Isayev</a> · GPA 3.99 / 4.0<br>Thesis proposal passed (Nov 2026) · Expected graduation Aug 2028</div>
     </div>
     <div class="edu-item reveal">
       <div class="edu-school">Southern University of Science and Technology</div>
@@ -469,18 +502,51 @@
   </div>
 </section>
 
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-label">04 — Research</div>
+  <h2>Current Projects</h2>
+  <div class="pub-list">
+    <div class="pub-item reveal">
+      <div class="pub-num">01</div>
+      <div class="pub-title">Does the model see the environment? Solvent shifts of organic dyes as a first test</div>
+      <div class="pub-authors">PhD thesis, Isayev Lab. A benchmark that scores what a model learns about the solvent separately from what it learns about the molecule, and a physics-informed model that starts from LoQI and AIMNet2 conformers and adds TD-DFT in virtual solvent continua. Code and data will be released with the papers.</div>
+      <div class="pub-venue">Aug 2026 – Present</div>
+    </div>
+    <div class="pub-item reveal">
+      <div class="pub-num">02</div>
+      <div class="pub-title">Automated stock-solution preparation</div>
+      <div class="pub-authors">With CMU RAILab: a workflow and software harness for preparing stock solutions on the Bunny workstation.</div>
+      <div class="pub-venue">Fall 2026 – Present</div>
+    </div>
+    <div class="pub-item reveal">
+      <div class="pub-num">03</div>
+      <div class="pub-title">ERC Synergy Grant SUSTECH</div>
+      <div class="pub-authors">AI methods for chemical data from patents, with partners in Pisa and Vienna.</div>
+      <div class="pub-venue">Fall 2026 – Present</div>
+    </div>
+    <div class="pub-item reveal">
+      <div class="pub-num">04</div>
+      <div class="pub-title">LLM agents for data analysis on the CMU Cloud Lab</div>
+      <div class="pub-authors">An agent platform that automates analysis workflows for wet-lab experiments run on the Cloud Lab.</div>
+      <div class="pub-venue">Fall 2026</div>
+    </div>
+  </div>
+</section>
+
 <!-- PUBLICATIONS -->
 <section id="publications">
-  <div class="section-label">03 — Research</div>
+  <div class="section-label">05 — Publications</div>
   <h2>Publications</h2>
   <div class="pub-list">
 
     <!-- First author #1 -->
     <div class="pub-item reveal">
       <div class="pub-num">01</div>
-      <div class="pub-title">High-Efficiency NIR-to-Visible Photon Upconversion with Atomically Precise Gold Nanoclusters</div>
-      <div class="pub-authors"><strong>Sihan Chen</strong>, Yitong Wang, Guiying He, Abhrojyoti Mazumder, Chloe Bi, Zhongyu Liu, Lianshun Luo, Avirup Sardar, Weijie Ji, and Rongchao Jin*</div>
-      <div class="pub-venue">Submitted <span class="pub-badge">First Author</span></div>
+      <div class="pub-title">Near-Unity Triplet Energy Transfer from Au<sub>76</sub> Nanocluster Sensitizer for NIR-to-Visible Photon Upconversion</div>
+      <div class="pub-authors"><strong>Sihan Chen</strong><sup>$</sup>, Yitong Wang<sup>$</sup>, Guiying He, Abhrojyoti Mazumder, Chloe Bi, Zhongyu Liu, Lianshun Luo, Avirup Sardar, Weijie Ji, and Rongchao Jin* (<sup>$</sup>equal contribution)</div>
+      <div class="pub-venue">In revision <span class="pub-badge">Co-first Author</span></div>
     </div>
 
     <!-- First author #2 -->
@@ -500,7 +566,7 @@
         <a href="https://openreview.net/pdf?id=nJvgBolRcR" target="_blank">ExpertLongBench: Benchmarking Language Models on Expert-Level Long-Form Generation Tasks with Structured Checklists</a>
       </div>
       <div class="pub-authors">Jie Ruan, Inderjeet Nair, Shuyang Cao, Amy Liu, Sheza Munir, Micah Pollens-Dempsey, Tiffany Chiang, Lucy Kates, Nicholas David, <strong>Sihan Chen</strong>, Ruxin Yang, Yuqian Yang, Jasmine Gump, Tessa Bialek, Vivek Sankaran, Margo Schlanger, Lu Wang*</div>
-      <div class="pub-venue">ICLR 2026 · 3.5K downloads</div>
+      <div class="pub-venue">ICLR 2026</div>
     </div>
 
     <div class="pub-item reveal">
@@ -589,9 +655,9 @@
 
 <!-- AI LEARNING -->
 <section id="ai-learning">
-  <div class="section-label">04 — AI Learning Journey</div>
+  <div class="section-label">06 — AI Learning Journey</div>
   <h2>Exploring AI &amp; LLMs</h2>
-  <p class="learning-intro">Actively building foundations in machine learning, transformers, and large language models — bridging experimental materials expertise with AI-driven scientific discovery.</p>
+  <p class="learning-intro">Actively building foundations in machine learning, transformers, and large language models, bridging experimental materials expertise with AI-driven scientific discovery.</p>
 
   <div class="courses-grid">
 
@@ -690,14 +756,14 @@
 
 <!-- AWARDS -->
 <section id="awards">
-  <div class="section-label">05 — Honors</div>
+  <div class="section-label">07 — Honors</div>
   <h2>Awards &amp; Recognition</h2>
   <div class="awards-grid">
     <div class="award-item reveal"><div class="award-diamond"></div>Outstanding Master's Students (2023)</div>
     <div class="award-item reveal"><div class="award-diamond"></div>National Scholarship (2019–2020)</div>
     <div class="award-item reveal"><div class="award-diamond"></div>National Inspirational Scholarship (2017–2019)</div>
-    <div class="award-item reveal"><div class="award-diamond"></div>National Chemical Design Competition — 2nd Prize (2019)</div>
-    <div class="award-item reveal"><div class="award-diamond"></div>Chemical Design Competition South China — 1st Prize (2019)</div>
+    <div class="award-item reveal"><div class="award-diamond"></div>National Chemical Design Competition, 2nd Prize (2019)</div>
+    <div class="award-item reveal"><div class="award-diamond"></div>Chemical Design Competition South China, 1st Prize (2019)</div>
     <div class="award-item reveal"><div class="award-diamond"></div>Outstanding Graduate, Faculty of Science (2021)</div>
     <div class="award-item reveal"><div class="award-diamond"></div>Outstanding Academic &amp; Scientific Contribution Award (2019)</div>
     <div class="award-item reveal"><div class="award-diamond"></div>Chemistry Alumni Scholarship (2019)</div>
